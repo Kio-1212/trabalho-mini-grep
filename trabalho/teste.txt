@@ -1,0 +1,12 @@
+Python é uma linguagem de programação muito popular.
+python é fácil de aprender, mas Python também é poderoso.
+PYTHON, Java e C são linguagens usadas na faculdade.
+
+Contato da Maria: maria@exemplo.com
+Outros e-mails: joao.silva@empresa.com.br e ana+teste@mail.org
+Telefones: (11) 98765-4321 e 21 3456-7890
+Fixo da secretaria: (31) 3333-4444
+A reunião será em 15/03/2025 e a entrega em 02/04/2025.
+Hoje é 02/12/2026.
+Tenho 3 gatos, 12 peixes e 150 livros.
+Esta linha não tem nada para encontrar.
