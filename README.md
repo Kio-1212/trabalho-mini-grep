@@ -1,2 +1,2 @@
 # trabalho-mini-grep
-Código para um mini grep, em python
+Código para um mini grep, em python!
